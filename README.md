@@ -1,45 +1,107 @@
-# Joshua Dourado
+<div align="center">
+  <a href="https://joshuadourado.pt/">
+    <img src="./banner.svg" alt="Joshua Dourado — Computational Engineering, Research Software &amp; 3D Engines" width="100%" />
+  </a>
 
-**Computational Engineering (MSc) · Research Software Engineer · Systems & Graphics Builder**  
-University of Aveiro, Portugal · [joshuadourado.pt](https://joshuadourado.pt/) ([Versão em Português](https://joshuadourado.pt/pt/))
+  <br/><br/>
 
-I study Computational Engineering at the **University of Aveiro** (BSc 2026, MSc 2026–2028) and build research software, engines, and interactive tools from first principles — spanning **formal verification**, **real-time 3D graphics**, **GPU path tracing**, **acoustic simulation**, **local AI/RAG**, and **full-stack systems**.
+  <a href="https://joshuadourado.pt/"><img src="https://img.shields.io/badge/Portfolio-joshuadourado.pt-6a35d6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://joshuadourado.pt/pt/"><img src="https://img.shields.io/badge/Vers%C3%A3o-PT--PT-2b1b59?style=for-the-badge" alt="Português" /></a>
+  <a href="https://www.linkedin.com/in/joshua-dourado-05b46314b/"><img src="https://img.shields.io/badge/LinkedIn-Joshua%20Dourado-1e1438?style=for-the-badge&logo=linkedin&logoColor=c4b5ea" alt="LinkedIn" /></a>
+  <a href="https://orcid.org/0009-0005-5360-6852"><img src="https://img.shields.io/badge/ORCID-0009--0005--5360--6852-1e1438?style=for-the-badge&logo=orcid&logoColor=a6ce39" alt="ORCID" /></a>
+  <a href="https://www.researchgate.net/profile/Joshua-Dourado"><img src="https://img.shields.io/badge/ResearchGate-Profile-1e1438?style=for-the-badge&logo=researchgate&logoColor=00ccbb" alt="ResearchGate" /></a>
+  <a href="mailto:joshuadourado@ua.pt"><img src="https://img.shields.io/badge/Email-joshuadourado%40ua.pt-1e1438?style=for-the-badge&logo=gmail&logoColor=ff8fb8" alt="Email" /></a>
+</div>
 
-- **Research Fellow** — CICECO / Phantom-G (photonic and magnetic materials), University of Aveiro *(since 2026)*
-- **Research Software Engineer** — LCS Aveiro, Department of Mathematics, University of Aveiro *(since 2025, FCT-supported)*
-- **Full-Stack Developer** — McDonald's Aveiro internal web & Android platform *(2025–2026)*
+<br/>
 
----
+> **Physics and maths first, then the software that makes them move.**  
+> MSc student in **Computational Engineering** at the **University of Aveiro** (BSc 2026 · MSc 2026–2028). I build engines, verification tools, and research software from first principles.
 
-## Featured Engineering Work
-
-| Project | What it is | Key Stack & Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **[Oficina](https://github.com/joshua137k/oficina)** | Open-source 2D & 3D game and app engine with visual scene editor, physics, and local multi-target export | Custom **WebGL 2** engine (no Three.js), **Rust + WebGPU** path tracer, **C++** 3D acoustic ray/echo engine, Web / Windows / Android / Linux export without Electron or Android Studio | [Site](https://joshuadourado.pt/Projetos/oficina/) · [Playable Games](https://joshuadourado.pt/Projetos/oficina/games.html) · [Code](https://github.com/joshua137k/oficina) |
-| **[AureaTeX](https://github.com/joshua137k/AureaTex)** | Self-hosted, real-time collaborative LaTeX editor | Browser editor with live multi-cursor sync, server-side **TeX Live**, SyncTeX, Git version history, Zotero/CrossRef imports, and **MCP** integration for AI assistants | [Live](https://aurea.joshuadourado.pt/) · [Overview](https://joshuadourado.pt/work/aureatex.html) · [Code](https://github.com/joshua137k/AureaTex) |
-| **Formal Verification Suite** *(LCS Aveiro)* | Three tools for labelled reactive graphs, timed automata, and probabilistic reactive models | **React Tool**, **RTA Tool** (clocks + LTL/CTL/DBM + **Uppaal** export), **RePA Tool** (probabilities + **PRISM** & **Storm** export) | [React Tool](https://joshuadourado.pt/work/react-tool.html) · [RTA Tool](https://joshuadourado.pt/work/rta-tool.html) · [RePA Tool](https://joshuadourado.pt/work/repa-tool.html) |
-| **[Urban Aveiro](https://joshuadourado.pt/work/urban-aveiro.html)** | City-scale street furniture detection & 3D LiDAR viewer *(Aveiro Tech Week Hackathon)* | Detected **26,000+ street objects** across **62,000 photos** and rendered **2.48M real LiDAR points** directly in the browser | [Live Map](https://urbano.joshuadourado.pt/) · [Case Study](https://joshuadourado.pt/work/urban-aveiro.html) |
-| **[A Memory for AIs](https://joshuadourado.pt/work/ai-memory.html)** | Local hybrid RAG & cross-agent persistent memory system | Combines **BM25** lexical search with dense vector embeddings (**Qdrant**) and MCP servers to ground local & cloud LLMs across codebases and notes | [How it works](https://joshuadourado.pt/work/ai-memory.html) |
-| **[JoshuaQuiz](https://joshuadourado.pt/work/joshuaquiz.html)** & **[Learn by Playing](https://joshuadourado.pt/work/learn.html)** | Live PIN-based classroom quiz platform (110+ public quizzes) and 8 interactive physics/CS labs | Real-time quiz web app + interactive simulations (waves, π collisions, laser reflections, Turing machine, sorting, soft-body slimes, EML calculator) | [JoshuaQuiz](https://joshuadourado.pt/Projetos/activities/) · [Experiments](https://joshuadourado.pt/work/learn.html) |
-
----
-
-## Core Technical Stack
-
-- **Languages:** Python, JavaScript / TypeScript, Rust, C++, C, PHP, SQL, LaTeX
-- **Graphics & Simulation:** WebGL 2, WebGPU, GPU Path Tracing, 3D Acoustic Modeling, LiDAR Point Clouds, Physics Engines
-- **Formal Methods & Scientific Computing:** Reactive Graphs, Timed & Probabilistic Automata, Uppaal, PRISM, Storm, Finite Element / Numerical Modeling
-- **AI & Systems:** Hybrid RAG (BM25 + Vector Search), MCP (Model Context Protocol), Self-Hosted Linux Infrastructure, Git, Docker
+- **Research Fellow** · CICECO / Phantom-G (photonic & magnetic materials), University of Aveiro *(since 2026)*
+- **Research Software Engineer** · LCS Aveiro, Department of Mathematics, University of Aveiro *(since 2025, FCT-supported)*
+- **Full-Stack Developer** · McDonald's Aveiro internal web & Android platform *(2025–2026)*
 
 ---
 
-## Profiles & Publications
+## Featured Projects
 
-- **Website:** [joshuadourado.pt](https://joshuadourado.pt/) · [joshuadourado.pt/pt/](https://joshuadourado.pt/pt/)
-- **LinkedIn:** [Joshua Dourado](https://www.linkedin.com/in/joshua-dourado-05b46314b/)
-- **ORCID:** [0009-0005-5360-6852](https://orcid.org/0009-0005-5360-6852)
-- **Ciência Vitae:** [E213-CB8D-5B48](https://www.cienciavitae.pt/portal/E213-CB8D-5B48)
-- **ResearchGate:** [Joshua Dourado](https://www.researchgate.net/profile/Joshua-Dourado)
-- **Email:** [joshuadourado@ua.pt](mailto:joshuadourado@ua.pt)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/joshua137k/oficina">
+        <img src="https://joshuadourado.pt/Projetos/oficina/cenas/praca.jpg" alt="Oficina 3D Game Engine" width="100%" />
+      </a>
+      <h3><a href="https://github.com/joshua137k/oficina">Oficina — 2D &amp; 3D Game Engine</a></h3>
+      <p>Open-source visual editor, custom <b>WebGL 2</b> engine (no Three.js), <b>Rust + WebGPU</b> path tracer, <b>C++</b> 3D acoustic engine, physics, and local Web / Windows / Android export without Electron or Android Studio.</p>
+      <p>
+        <a href="https://joshuadourado.pt/Projetos/oficina/"><b>Website</b></a> ·
+        <a href="https://joshuadourado.pt/Projetos/oficina/games.html"><b>Playable Games</b></a> ·
+        <a href="https://github.com/joshua137k/oficina"><b>Source</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/joshua137k/AureaTex">
+        <img src="https://joshuadourado.pt/work/img/aurea-n.jpg?v=35a4476b" alt="AureaTeX Collaborative LaTeX Editor" width="100%" />
+      </a>
+      <h3><a href="https://github.com/joshua137k/AureaTex">AureaTeX — Collaborative LaTeX</a></h3>
+      <p>Self-hosted real-time LaTeX editor running in the browser with server-side <b>TeX Live</b>, SyncTeX, full <b>Git</b> history, Zotero/CrossRef imports, and <b>MCP</b> support for AI assistants.</p>
+      <p>
+        <a href="https://aurea.joshuadourado.pt/"><b>Live App</b></a> ·
+        <a href="https://joshuadourado.pt/work/aureatex.html"><b>How it works</b></a> ·
+        <a href="https://github.com/joshua137k/AureaTex"><b>Source</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://joshuadourado.pt/work/rta-tool.html">
+        <img src="https://joshuadourado.pt/work/img/rta-n.jpg?v=b87ce2a3" alt="RTA Tool and Reconfigurable Automata Suite" width="100%" />
+      </a>
+      <h3><a href="https://joshuadourado.pt/work/rta-tool.html">Formal Verification Suite (LCS Aveiro)</a></h3>
+      <p>Three modelling &amp; verification environments for automata that rewire themselves at runtime: <b>React Tool</b>, <b>RTA Tool</b> (clocks, LTL/CTL, DBM, <b>Uppaal</b> export), and <b>RePA Tool</b> (probabilities, <b>PRISM / Storm</b>).</p>
+      <p>
+        <a href="https://joshuadourado.pt/work/react-tool.html"><b>React Tool</b></a> ·
+        <a href="https://joshuadourado.pt/work/rta-tool.html"><b>RTA Tool</b></a> ·
+        <a href="https://joshuadourado.pt/work/repa-tool.html"><b>RePA Tool</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://joshuadourado.pt/work/urban-aveiro.html">
+        <img src="https://joshuadourado.pt/work/img/forest-n.jpg?v=9f9329d2" alt="Enchanted Forest and Interactive Simulations" width="100%" />
+      </a>
+      <h3><a href="https://joshuadourado.pt/work/learn.html">Simulations, LiDAR &amp; Local AI</a></h3>
+      <p><b>Urban Aveiro</b> (26,000+ street objects in 62,000 photos + <b>2.48M LiDAR points</b> in browser), <b>A Memory for AIs</b> (local BM25 + vector RAG), <b>JoshuaQuiz</b> (110+ public quizzes), and 8 interactive physics/CS labs.</p>
+      <p>
+        <a href="https://joshuadourado.pt/work/urban-aveiro.html"><b>Urban Aveiro</b></a> ·
+        <a href="https://joshuadourado.pt/work/ai-memory.html"><b>AI Memory</b></a> ·
+        <a href="https://joshuadourado.pt/work/learn.html"><b>Experiments</b></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-<sub>Also published academically as <strong>Joshua Dourado Capistrano</strong> / <strong>Joshua Capistrano</strong> (University of Aveiro, Portugal).</sub>
+---
+
+## Technical Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-1e1438?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-1e1438?style=flat-square&logo=cplusplus&logoColor=9d7dff" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python-1e1438?style=flat-square&logo=python&logoColor=ffd24d" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript%20%2F%20TypeScript-1e1438?style=flat-square&logo=typescript&logoColor=c4b5ea" alt="JS/TS"/>
+  <img src="https://img.shields.io/badge/WebGL%202%20%2F%20WebGPU-6a35d6?style=flat-square&logo=webgl&logoColor=white" alt="WebGL 2 / WebGPU"/>
+  <img src="https://img.shields.io/badge/LaTeX-1e1438?style=flat-square&logo=latex&logoColor=white" alt="LaTeX"/>
+  <img src="https://img.shields.io/badge/Formal%20Verification-6a35d6?style=flat-square" alt="Formal Verification"/>
+  <img src="https://img.shields.io/badge/Hybrid%20RAG%20%2F%20MCP-6a35d6?style=flat-square" alt="Hybrid RAG / MCP"/>
+  <img src="https://img.shields.io/badge/Linux%20%2F%20Docker%20%2F%20Git-1e1438?style=flat-square&logo=linux&logoColor=c4b5ea" alt="Linux / Docker / Git"/>
+</p>
+
+<div align="center">
+  <br/>
+  <sub>
+    Full portfolio: <a href="https://joshuadourado.pt/">joshuadourado.pt</a> ·
+    <a href="https://www.cienciavitae.pt/portal/E213-CB8D-5B48">Ciência Vitae</a> ·
+    Published academically as <b>Joshua Dourado Capistrano</b> / <b>Joshua Capistrano</b> (University of Aveiro, Portugal)
+  </sub>
+</div>
