@@ -1,12 +1,16 @@
 <div align="center">
   <a href="https://joshuadourado.pt/">
-    <img src="./banner.svg" alt="Joshua Dourado — Computational Engineering, Research Software &amp; 3D Engines" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="./banner-light.png" />
+      <img src="./banner-light.png" alt="Joshua Dourado — Computational engineering and research software" width="100%" />
+    </picture>
   </a>
 
   <br/><br/>
 
   <a href="https://joshuadourado.pt/"><img src="https://img.shields.io/badge/Portfolio-joshuadourado.pt-6a35d6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://joshuadourado.pt/pt/"><img src="https://img.shields.io/badge/Vers%C3%A3o-PT--PT-2b1b59?style=for-the-badge" alt="Português" /></a>
+  <a href="https://joshuadourado.pt/pt/"><img src="https://img.shields.io/badge/Portugu%C3%AAs-PT--PT-2b1b59?style=for-the-badge" alt="Português" /></a>
   <a href="https://www.linkedin.com/in/joshua-dourado-05b46314b/"><img src="https://img.shields.io/badge/LinkedIn-Joshua%20Dourado-1e1438?style=for-the-badge&logo=linkedin&logoColor=c4b5ea" alt="LinkedIn" /></a>
   <a href="https://orcid.org/0009-0005-5360-6852"><img src="https://img.shields.io/badge/ORCID-0009--0005--5360--6852-1e1438?style=for-the-badge&logo=orcid&logoColor=a6ce39" alt="ORCID" /></a>
   <a href="https://www.researchgate.net/profile/Joshua-Dourado"><img src="https://img.shields.io/badge/ResearchGate-Profile-1e1438?style=for-the-badge&logo=researchgate&logoColor=00ccbb" alt="ResearchGate" /></a>
@@ -16,7 +20,7 @@
 <br/>
 
 > **Physics and maths first, then the software that makes them move.**  
-> MSc student in **Computational Engineering** at the **University of Aveiro** (BSc 2026 · MSc 2026–2028). I build engines, verification tools, and research software from first principles.
+> MSc in **Computational Engineering** at the **University of Aveiro**, Portugal (BSc 2026 · MSc 2026–2028).
 
 - **Research Fellow** · CICECO / Phantom-G (photonic & magnetic materials), University of Aveiro *(since 2026)*
 - **Research Software Engineer** · LCS Aveiro, Department of Mathematics, University of Aveiro *(since 2025, FCT-supported)*
@@ -24,7 +28,7 @@
 
 ---
 
-## Featured Projects
+## Featured Work
 
 <table>
   <tr>
@@ -100,7 +104,7 @@
 <div align="center">
   <br/>
   <sub>
-    Full portfolio: <a href="https://joshuadourado.pt/">joshuadourado.pt</a> ·
+    <a href="https://joshuadourado.pt/">joshuadourado.pt</a> ·
     <a href="https://www.cienciavitae.pt/portal/E213-CB8D-5B48">Ciência Vitae</a> ·
     Published academically as <b>Joshua Dourado Capistrano</b> / <b>Joshua Capistrano</b> (University of Aveiro, Portugal)
   </sub>
